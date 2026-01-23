@@ -10,4 +10,6 @@ Ya esta terminado. Desde la pagina del inicio hasta la del final:
 <img width="1338" height="603" alt="image" src="https://github.com/user-attachments/assets/bbec0475-cc09-4e31-8bb8-f491e3ff5d49" />
 <img width="1328" height="600" alt="image" src="https://github.com/user-attachments/assets/b92ae9d1-8af5-40f9-9409-5a227ade9fc4" />
 
+El enlace par ver:
+http://127.0.0.1/?elementor_library=zara-3
 
